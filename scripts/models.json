@@ -1,0 +1,59 @@
+{
+  "_comment": "tinyasr model packs (https://huggingface.co/TelegramMessenger/TinyASR/tree/main/models) bundled into each build variant. Model file names are <id>.tzf; languages are the '-'-separated parts of the id.",
+  "variants": {
+    "ru": [
+      "en-ru-uk"
+    ],
+    "multi": [
+      "en-ru-uk",
+      "en-es-it-pt",
+      "fr-de",
+      "pl-cs-sk",
+      "nl-sv-no-da-is-af",
+      "tr-az",
+      "zh",
+      "ja",
+      "ko"
+    ],
+    "all": [
+      "am",
+      "ar",
+      "be",
+      "bg-sr-hr-bs-sl-mk",
+      "bn",
+      "el",
+      "en-es-it-pt",
+      "en-fa",
+      "en-km",
+      "en-ru-uk",
+      "fa",
+      "fr-de",
+      "gu-bn-pa-si-or-as",
+      "he",
+      "hi-mr-ur",
+      "hu-fi-et",
+      "id-ms",
+      "ja",
+      "ka-hy",
+      "kk-ky",
+      "ko",
+      "ku",
+      "lt-lv",
+      "mn",
+      "my",
+      "nl-sv-no-da-is-af",
+      "pl-cs-sk",
+      "ro-sq",
+      "ta-te-kn-ml",
+      "tg",
+      "th-lo",
+      "tk",
+      "tr-az",
+      "tt-ba",
+      "uz",
+      "vi",
+      "yue",
+      "zh"
+    ]
+  }
+}

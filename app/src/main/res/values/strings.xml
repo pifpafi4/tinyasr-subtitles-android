@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Субтитры поверх окон</string>
+    <string name="notification_channel_name">Субтитры</string>
+    <string name="notification_channel_description">Уведомление о работающем распознавании речи</string>
+    <string name="notification_title">Субтитры активны</string>
+    <string name="notification_preparing">Подготовка…</string>
+    <string name="notification_listening">Слушаю звук устройства</string>
+    <string name="notification_stop">Остановить</string>
+    <string name="marker_drag">Перетащить</string>
+    <string name="marker_settings">Открыть настройки</string>
+    <string name="marker_close">Остановить субтитры</string>
+</resources>
